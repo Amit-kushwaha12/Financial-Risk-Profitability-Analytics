@@ -1,0 +1,24 @@
+# Raw datasets
+*.csv
+*.zip
+*.parquet
+
+# Large Power BI files
+*.pbix
+
+# Sensitive configuration
+.env
+.env.*
+*.pem
+credentials.json
+config.ini
+
+# Python temporary files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Windows temporary files
+Thumbs.db
+desktop.ini
